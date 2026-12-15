@@ -1,8 +1,12 @@
 package com.asestefan.mutationcraft.behavior;
 
+import com.asestefan.mutationcraft.MutationcraftMod;
 import com.asestefan.mutationcraft.config.MutationcraftConfig;
 import com.asestefan.mutationcraft.network.ModVariables;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
@@ -56,6 +60,16 @@ public final class Spawning {
             return MutationcraftConfig.BOSS_MUTANTS_SPAWN.get();
         }
         return true;
+    }
+
+    public static boolean mobEnabled(EntityType<?> type) {
+        ResourceLocation id = BuiltInRegistries.ENTITY_TYPE.getKey(type);
+        return !id.getNamespace().equals(MutationcraftMod.MODID) || mobEnabled(id.getPath());
+    }
+
+    public static boolean mobEnabled(String id) {
+        MutationcraftConfig.Toggle toggle = MutationcraftConfig.ENABLED_MOBS.get(id);
+        return toggle == null || toggle.get();
     }
 
     public static double threshold(double[] thresholds, int stage) {

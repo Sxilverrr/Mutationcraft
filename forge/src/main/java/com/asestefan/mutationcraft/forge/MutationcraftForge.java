@@ -70,7 +70,10 @@ public class MutationcraftForge {
                 section = entry.section;
                 config.translation("mutationcraft.configuration." + section).push(section);
             }
-            config.comment(entry.comment).translation("mutationcraft.configuration." + entry.name);
+            if (entry.comment != null) {
+                config.comment(entry.comment);
+            }
+            config.translation(entry.translation);
             if (entry instanceof MutationcraftConfig.Toggle toggle) {
                 ForgeConfigSpec.BooleanValue value = config.define(toggle.name, toggle.defaultValue);
                 toggle.bind(value::get);
@@ -207,7 +210,9 @@ public class MutationcraftForge {
     }
 
     private void onEntityJoin(net.minecraftforge.event.entity.EntityJoinLevelEvent event) {
-        ModEvents.onEntityJoin(event.getEntity());
+        if (ModEvents.onEntityJoin(event.getEntity(), event.loadedFromDisk())) {
+            event.setCanceled(true);
+        }
     }
 
     private void onEntityInteract(PlayerInteractEvent.EntityInteract event) {

@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "原版和其他模組的敵對生物一看到突變體就會攻擊。",
   "mutationcraft.configuration.villageSirens": "村莊警報",
   "mutationcraft.configuration.villageSirens.tooltip": "突變體在村莊內時，村莊會響起警報和警笛。",
+  "mutationcraft.configuration.enabledMobs": "啟用的生物",
   "mutationcraft.configuration.endermanBringsMutants": "同化終界使者帶來突變體",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "同化終界使者會把其他突變體傳送到你身邊。",
   "mutationcraft.configuration.endermanTeleportsToYou": "同化終界使者傳送到你身邊",

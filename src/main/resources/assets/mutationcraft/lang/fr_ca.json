@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "Les mobs hostiles du jeu et d'autres mods attaquent les mutants à vue.",
   "mutationcraft.configuration.villageSirens": "Sirènes de village",
   "mutationcraft.configuration.villageSirens.tooltip": "Les villages déclenchent alarmes et sirènes tant que des mutants s'y trouvent.",
+  "mutationcraft.configuration.enabledMobs": "Mobs activés",
   "mutationcraft.configuration.endermanBringsMutants": "L'enderman assimilé amène des mutants",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Les endermen assimilés téléportent d'autres mutants vers toi.",
   "mutationcraft.configuration.endermanTeleportsToYou": "L'enderman assimilé se téléporte vers toi",

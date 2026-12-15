@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "As criaturas hostis do jogo base e de outros mods atacam os mutantes assim que os veem.",
   "mutationcraft.configuration.villageSirens": "Sirenes de aldeia",
   "mutationcraft.configuration.villageSirens.tooltip": "As aldeias fazem soar alarmes e sirenes enquanto houver mutantes dentro delas.",
+  "mutationcraft.configuration.enabledMobs": "Criaturas ativadas",
   "mutationcraft.configuration.endermanBringsMutants": "Enderman Assimilado traz mutantes",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Os Endermen Assimilados teletransportam outros mutantes até ti.",
   "mutationcraft.configuration.endermanTeleportsToYou": "Enderman Assimilado teletransporta-se até ti",

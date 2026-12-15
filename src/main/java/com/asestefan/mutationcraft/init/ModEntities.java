@@ -1,6 +1,7 @@
 package com.asestefan.mutationcraft.init;
 
 import com.asestefan.mutationcraft.behavior.Spawning;
+import com.asestefan.mutationcraft.config.MutationcraftConfig;
 import com.asestefan.mutationcraft.entity.*;
 import com.asestefan.mutationcraft.platform.Services;
 import com.asestefan.mutationcraft.registry.ModRegistry;
@@ -46,7 +47,7 @@ public final class ModEntities {
     public static final ModRegistry.Entry<EntityType<HazmatHelicopterEntity>> HAZMAT_HELICOPTER = creature("hazmat_helicopter", HazmatHelicopterEntity::new, 128, 1.2F, 1.8F);
     public static final ModRegistry.Entry<EntityType<AssimilatedWolfEntity>> ASSIMILATED_WOLF = mob("assimilated_wolf", AssimilatedWolfEntity::new, 64, 1.3F, 0.8F);
     public static final ModRegistry.Entry<EntityType<HazmatLeaderEntity>> HAZMAT_LEADER = creature("hazmat_leader", HazmatLeaderEntity::new, 64, 0.9F, 1.8F);
-    public static final ModRegistry.Entry<EntityType<HazmatFlamethrowerEntity>> HAZMAT_FLAMETHROWER = register("hazmat_flamethrower", EntityType.Builder.<HazmatFlamethrowerEntity>of(HazmatFlamethrowerEntity::new, MobCategory.CREATURE).clientTrackingRange(64).updateInterval(3).fireImmune().sized(0.9F, 1.8F));
+    public static final ModRegistry.Entry<EntityType<HazmatFlamethrowerEntity>> HAZMAT_FLAMETHROWER = living("hazmat_flamethrower", EntityType.Builder.<HazmatFlamethrowerEntity>of(HazmatFlamethrowerEntity::new, MobCategory.CREATURE).clientTrackingRange(64).updateInterval(3).fireImmune().sized(0.9F, 1.8F));
     public static final ModRegistry.Entry<EntityType<HazmatMedicEntity>> HAZMAT_MEDIC = creature("hazmat_medic", HazmatMedicEntity::new, 64, 0.9F, 1.8F);
     public static final ModRegistry.Entry<EntityType<AssimilatedFoxEntity>> ASSIMILATED_FOX = mob("assimilated_fox", AssimilatedFoxEntity::new, 64, 0.8F, 0.8F);
     public static final ModRegistry.Entry<EntityType<AssimilatedBearEntity>> ASSIMILATED_BEAR = mob("assimilated_bear", AssimilatedBearEntity::new, 64, 0.6F, 1.8F);
@@ -70,11 +71,16 @@ public final class ModEntities {
     public static final ModRegistry.Entry<EntityType<HeavyHookEntity>> HEAVY_HOOK = mob("heavy_hook", HeavyHookEntity::new, 64, 1.8F, 4.2F);
 
     private static <T extends Entity> ModRegistry.Entry<EntityType<T>> mob(String name, EntityType.EntityFactory<T> factory, int range, float width, float height) {
-        return register(name, EntityType.Builder.of(factory, MobCategory.MONSTER).clientTrackingRange(range).updateInterval(3).sized(width, height));
+        return living(name, EntityType.Builder.of(factory, MobCategory.MONSTER).clientTrackingRange(range).updateInterval(3).sized(width, height));
     }
 
     private static <T extends Entity> ModRegistry.Entry<EntityType<T>> creature(String name, EntityType.EntityFactory<T> factory, int range, float width, float height) {
-        return register(name, EntityType.Builder.of(factory, MobCategory.CREATURE).clientTrackingRange(range).updateInterval(3).sized(width, height));
+        return living(name, EntityType.Builder.of(factory, MobCategory.CREATURE).clientTrackingRange(range).updateInterval(3).sized(width, height));
+    }
+
+    private static <T extends Entity> ModRegistry.Entry<EntityType<T>> living(String name, EntityType.Builder<T> builder) {
+        MutationcraftConfig.mobToggle(name);
+        return register(name, builder);
     }
 
     private static <T extends Entity> ModRegistry.Entry<EntityType<T>> register(String name, EntityType.Builder<T> builder) {

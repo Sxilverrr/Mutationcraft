@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "Feindliche Kreaturen aus dem Spiel und anderen Mods greifen Mutanten auf Sicht an.",
   "mutationcraft.configuration.villageSirens": "Dorfsirenen",
   "mutationcraft.configuration.villageSirens.tooltip": "Dörfer lösen Alarme und Sirenen aus, solange Mutanten in ihnen sind.",
+  "mutationcraft.configuration.enabledMobs": "Aktivierte Kreaturen",
   "mutationcraft.configuration.endermanBringsMutants": "Assimilierter Enderman bringt Mutanten",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Assimilierte Endermen teleportieren andere Mutanten zu dir.",
   "mutationcraft.configuration.endermanTeleportsToYou": "Assimilierter Enderman teleportiert sich zu dir",

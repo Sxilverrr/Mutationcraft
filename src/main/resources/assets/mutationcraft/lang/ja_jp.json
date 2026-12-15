@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "バニラや他のMODの敵対モブがミュータントを見つけると攻撃する。",
   "mutationcraft.configuration.villageSirens": "村のサイレン",
   "mutationcraft.configuration.villageSirens.tooltip": "村の中にミュータントがいる間、村で警報とサイレンが鳴る。",
+  "mutationcraft.configuration.enabledMobs": "有効なモブ",
   "mutationcraft.configuration.endermanBringsMutants": "同化したエンダーマンがミュータントを連れてくる",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "同化したエンダーマンが他のミュータントをあなたの元へテレポートさせる。",
   "mutationcraft.configuration.endermanTeleportsToYou": "同化したエンダーマンがあなたの元へテレポート",

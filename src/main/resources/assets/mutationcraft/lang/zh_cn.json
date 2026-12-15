@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "原版和其他模组的敌对生物会主动攻击看到的变异体。",
   "mutationcraft.configuration.villageSirens": "村庄警报",
   "mutationcraft.configuration.villageSirens.tooltip": "有变异体在村庄内时，村庄会拉响警报和警笛。",
+  "mutationcraft.configuration.enabledMobs": "启用的生物",
   "mutationcraft.configuration.endermanBringsMutants": "同化末影人带来变异体",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "同化末影人会把其他变异体传送到你身边。",
   "mutationcraft.configuration.endermanTeleportsToYou": "同化末影人传送到你身边",

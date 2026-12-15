@@ -9,6 +9,7 @@ import com.asestefan.mutationcraft.ModUtil;
 import com.asestefan.mutationcraft.MutationcraftMod;
 import com.asestefan.mutationcraft.behavior.FlameSpray;
 import com.asestefan.mutationcraft.behavior.MutantStats;
+import com.asestefan.mutationcraft.behavior.Spawning;
 import com.asestefan.mutationcraft.config.MutationcraftConfig;
 import com.asestefan.mutationcraft.entity.AnimatedMutant;
 import com.asestefan.mutationcraft.init.ModMobEffects;
@@ -93,9 +94,13 @@ public final class ModEvents {
         }
     }
 
-    public static void onEntityJoin(Entity entity) {
+    public static boolean onEntityJoin(Entity entity, boolean loadedFromDisk) {
+        if (!loadedFromDisk && !entity.level().isClientSide() && !Spawning.mobEnabled(entity.getType())) {
+            return true;
+        }
         mutantEnemies(entity);
         MutantStats.onJoin(entity);
+        return false;
     }
 
     public static boolean onEntityInteract(Player player, Entity target, InteractionHand hand) {

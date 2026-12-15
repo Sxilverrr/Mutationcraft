@@ -1,6 +1,7 @@
 package com.asestefan.mutationcraft.init;
 
 import net.minecraft.world.item.SpawnEggItem;
+import com.asestefan.mutationcraft.behavior.Spawning;
 import com.asestefan.mutationcraft.registry.ModRegistry;
 import java.util.List;
 import java.util.function.Supplier;
@@ -18,7 +19,7 @@ public final class ModTabs {
             .icon(() -> new ItemStack(ModItems.PUTRID_HEART.get()))
             .displayItems((parameters, output) -> {
                 for (ModRegistry.Entry<? extends Item> entry : ModItems.REGISTRY.entries()) {
-                    if (entry.get() instanceof SpawnEggItem) {
+                    if (entry.get() instanceof SpawnEggItem && Spawning.mobEnabled(entry.getId().getPath().replace("_spawn_egg", ""))) {
                         output.accept(entry.get());
                     }
                 }

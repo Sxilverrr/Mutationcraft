@@ -1,12 +1,15 @@
 package com.asestefan.mutationcraft.config;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.function.BooleanSupplier;
 import java.util.function.DoubleSupplier;
 
 public final class MutationcraftConfig {
     public static final List<Entry> ENTRIES = new ArrayList<>();
+    public static final Map<String, Toggle> ENABLED_MOBS = new HashMap<>();
 
     public static final Toggle MOBS_SPAWN_NATURALLY = toggle("spawning", "mobsSpawnNaturally", "Mutants spawn naturally in the world.", true);
     public static final Toggle HAZMATS_SPAWN_NATURALLY = toggle("spawning", "hazmatsSpawnNaturally", "Hazmats spawn naturally.", true);
@@ -86,7 +89,7 @@ public final class MutationcraftConfig {
     public static final Toggle MOB_DROPS = toggle("drops", "mobDrops", "Mutants drop their loot.", true);
 
     private static Toggle toggle(String section, String name, String comment, boolean defaultValue) {
-        Toggle toggle = new Toggle(section, name, comment, defaultValue);
+        Toggle toggle = new Toggle(section, name, comment, "mutationcraft.configuration." + name, defaultValue);
         ENTRIES.add(toggle);
         return toggle;
     }
@@ -97,15 +100,23 @@ public final class MutationcraftConfig {
         return number;
     }
 
+    public static void mobToggle(String id) {
+        Toggle toggle = new Toggle("enabledMobs", id, null, "entity.mutationcraft." + id, true);
+        ENTRIES.add(toggle);
+        ENABLED_MOBS.put(id, toggle);
+    }
+
     public abstract static class Entry {
         public final String section;
         public final String name;
         public final String comment;
+        public final String translation;
 
-        private Entry(String section, String name, String comment) {
+        private Entry(String section, String name, String comment, String translation) {
             this.section = section;
             this.name = name;
             this.comment = comment;
+            this.translation = translation;
         }
     }
 
@@ -113,8 +124,8 @@ public final class MutationcraftConfig {
         public final boolean defaultValue;
         private BooleanSupplier value;
 
-        private Toggle(String section, String name, String comment, boolean defaultValue) {
-            super(section, name, comment);
+        private Toggle(String section, String name, String comment, String translation, boolean defaultValue) {
+            super(section, name, comment, translation);
             this.defaultValue = defaultValue;
         }
 
@@ -141,7 +152,7 @@ public final class MutationcraftConfig {
         private DoubleSupplier value;
 
         private Number(String section, String name, String comment, double defaultValue, double min, double max) {
-            super(section, name, comment);
+            super(section, name, comment, "mutationcraft.configuration." + name);
             this.defaultValue = defaultValue;
             this.min = min;
             this.max = max;

@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "Oyunun kendi saldırgan canlıları ve diğer modlardakiler mutantları görünce saldırır.",
   "mutationcraft.configuration.villageSirens": "Köy sirenleri",
   "mutationcraft.configuration.villageSirens.tooltip": "Mutantlar içerideyken köylerde alarm ve siren çalar.",
+  "mutationcraft.configuration.enabledMobs": "Etkin canlılar",
   "mutationcraft.configuration.endermanBringsMutants": "Asimile Enderman mutant getirsin",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Asimile Enderman diğer mutantları yanınıza ışınlar.",
   "mutationcraft.configuration.endermanTeleportsToYou": "Asimile Enderman yanınıza ışınlansın",

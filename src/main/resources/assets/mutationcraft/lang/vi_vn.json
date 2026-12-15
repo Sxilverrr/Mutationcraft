@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "Sinh vật ác của trò chơi gốc và của các mod khác tấn công quái vật đột biến ngay khi nhìn thấy.",
   "mutationcraft.configuration.villageSirens": "Còi báo động làng",
   "mutationcraft.configuration.villageSirens.tooltip": "Làng phát báo động và còi hú khi quái vật đột biến ở bên trong.",
+  "mutationcraft.configuration.enabledMobs": "Sinh vật được bật",
   "mutationcraft.configuration.endermanBringsMutants": "Người Ender bị đồng hoá mang quái vật đột biến đến",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Người Ender bị đồng hoá dịch chuyển các quái vật đột biến khác đến chỗ bạn.",
   "mutationcraft.configuration.endermanTeleportsToYou": "Người Ender bị đồng hoá dịch chuyển đến bạn",

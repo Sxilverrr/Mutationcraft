@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "Враждебные мобы из игры и других модов нападают на мутантов при виде.",
   "mutationcraft.configuration.villageSirens": "Сирены в деревнях",
   "mutationcraft.configuration.villageSirens.tooltip": "В деревнях звучат тревога и сирены, пока внутри есть мутанты.",
+  "mutationcraft.configuration.enabledMobs": "Включённые мобы",
   "mutationcraft.configuration.endermanBringsMutants": "Ассимилированный эндермен приводит мутантов",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Ассимилированные эндермены телепортируют к вам других мутантов.",
   "mutationcraft.configuration.endermanTeleportsToYou": "Ассимилированный эндермен телепортируется к вам",

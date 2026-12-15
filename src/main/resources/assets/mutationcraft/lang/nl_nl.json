@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "Vijandige wezens uit het basisspel en andere mods vallen mutanten aan zodra ze die zien.",
   "mutationcraft.configuration.villageSirens": "Dorpssirenes",
   "mutationcraft.configuration.villageSirens.tooltip": "Dorpen laten alarmen en sirenes horen zolang er mutanten binnen zijn.",
+  "mutationcraft.configuration.enabledMobs": "Ingeschakelde wezens",
   "mutationcraft.configuration.endermanBringsMutants": "Geassimileerde enderman brengt mutanten",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Geassimileerde endermannen teleporteren andere mutanten naar je toe.",
   "mutationcraft.configuration.endermanTeleportsToYou": "Geassimileerde enderman teleporteert naar je toe",

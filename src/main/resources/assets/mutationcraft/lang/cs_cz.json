@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "Nepřátelská stvoření ze základní hry i z jiných modů útočí na mutanty, jakmile je spatří.",
   "mutationcraft.configuration.villageSirens": "Vesnické sirény",
   "mutationcraft.configuration.villageSirens.tooltip": "Ve vesnicích zní poplach a sirény, dokud jsou v nich mutanti.",
+  "mutationcraft.configuration.enabledMobs": "Povolená stvoření",
   "mutationcraft.configuration.endermanBringsMutants": "Asimilovaný enderman přivádí mutanty",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Asimilovaní endermani k tobě teleportují další mutanty.",
   "mutationcraft.configuration.endermanTeleportsToYou": "Asimilovaný enderman se teleportuje k tobě",

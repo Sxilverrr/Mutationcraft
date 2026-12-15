@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "Makhluk jahat dari vanilla dan mod lain menyerang mutan begitu melihatnya.",
   "mutationcraft.configuration.villageSirens": "Sirene desa",
   "mutationcraft.configuration.villageSirens.tooltip": "Desa membunyikan alarm dan sirene selama ada mutan di dalamnya.",
+  "mutationcraft.configuration.enabledMobs": "Makhluk aktif",
   "mutationcraft.configuration.endermanBringsMutants": "Enderman Terasimilasi membawa mutan",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Enderman Terasimilasi menteleportasikan mutan lain ke tempat Anda.",
   "mutationcraft.configuration.endermanTeleportsToYou": "Enderman Terasimilasi berteleportasi ke Anda",

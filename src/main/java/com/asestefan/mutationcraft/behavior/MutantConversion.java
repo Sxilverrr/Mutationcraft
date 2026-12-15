@@ -94,7 +94,7 @@ public final class MutantConversion {
     }
 
     public static Mob convert(Entity victim, EntityType<? extends Mob> type, SoundEvent sound) {
-        if (!(victim.level() instanceof ServerLevel level) || wasConverted(victim)) {
+        if (!(victim.level() instanceof ServerLevel level) || wasConverted(victim) || !Spawning.mobEnabled(type)) {
             return null;
         }
         Mob mob = type.create(level);
@@ -114,7 +114,7 @@ public final class MutantConversion {
     }
 
     public static Mob evolve(Mob from, EntityType<? extends Mob> type, SoundEvent sound) {
-        if (!(from.level() instanceof ServerLevel level) || !from.isAlive()) {
+        if (!(from.level() instanceof ServerLevel level) || !from.isAlive() || !Spawning.mobEnabled(type)) {
             return null;
         }
         Mob mob = from.convertTo(type, false);

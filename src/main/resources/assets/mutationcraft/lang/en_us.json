@@ -226,6 +226,7 @@
   "mutationcraft.configuration.hostilesFightMutants.tooltip": "Hostile mobs from vanilla and other mods attack mutants on sight.",
   "mutationcraft.configuration.villageSirens": "Village sirens",
   "mutationcraft.configuration.villageSirens.tooltip": "Villages sound alarms and sirens while mutants are inside them.",
+  "mutationcraft.configuration.enabledMobs": "Enabled mobs",
   "mutationcraft.configuration.endermanBringsMutants": "Assimilated Enderman brings mutants",
   "mutationcraft.configuration.endermanBringsMutants.tooltip": "Assimilated Endermen teleport other mutants to you.",
   "mutationcraft.configuration.endermanTeleportsToYou": "Assimilated Enderman teleports to you",
